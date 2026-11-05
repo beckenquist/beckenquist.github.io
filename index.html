@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 26 20%27%3E%3Crect width=%2726%27 height=%2720%27 rx=%274%27 fill=%27%230E1A13%27/%3E%3Cpath d=%27M3 17 L10 7 L13 11 L16.5 5 L23 17 Z%27 fill=%27none%27 stroke=%27%23E7DED0%27 stroke-width=%271.6%27/%3E%3Ccircle cx=%2716.5%27 cy=%275%27 r=%272%27 fill=%27%23E9A23B%27/%3E%3C/svg%3E">
+<meta property="og:title" content="Beck Enquist"><meta property="og:description" content="Finance student at the University of Arizona focused on climate risk and sustainable supply chains."><meta property="og:image" content="media/photos/humphreys-summit.jpg">
+<title>Beck Enquist</title>
+<meta name="description" content="Beck Enquist, finance student at the University of Arizona Eller College of Management, focused on climate risk and sustainable supply chains.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@500;600&family=Mrs+Saint+Delafield&family=Montserrat:wght@500;600;700;800;900&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<div class="top" id="topbar">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="#top" aria-label="Beck Enquist, back to top">
+        <svg width="26" height="20" viewBox="0 0 26 20" aria-hidden="true"><path d="M1 19 L9.5 6 L13 11 L16.5 4 L25 19 Z" fill="none" stroke="#E7DED0" stroke-width="1.8" stroke-linejoin="round"/><circle cx="16.5" cy="4" r="2.4" fill="#E9A23B"/></svg>
+        Beck Enquist
+      </a>
+      <div class="nav-right">
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navList">Menu</button>
+        <ul id="navList"><li><a href="about.html">About</a></li><li><a href="video.html">Video</a></li><li><a href="trailhead.html">My Story</a></li><li><a href="growth.html">Who I Am</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="next-climb.html">Next Climb</a></li></ul>
+        <a class="cta" href="#contact">Let's Talk</a>
+      </div>
+    </nav>
+  </div>
+  <div class="trail" id="trail">
+    <div class="wrap tr-wrap">
+      <div class="tr-map" id="trMap" aria-hidden="true"></div>
+      <div class="tr-read">
+        <small>Humphreys Peak Trail</small>
+        <b id="trFt">9,300 ft</b>
+        <span id="trSec">Trailhead<em class="mi"> · mile 0.0 of 4.8</em></span>
+        <i class="tr-bar" aria-hidden="true"><i id="trBar"></i></i>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main>
+<header class="hero cover" id="top">
+  <canvas class="topo" data-topo="hero" aria-hidden="true"></canvas>
+  <div class="wrap cover-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="wp">Trailhead</span> <span class="ft">9,300 ft</span> <span>Welcome to the trail</span></p>
+      <h1 class="giant-name"><span>Beck</span> <span>Enquist</span></h1>
+      <p class="hero-role">Finance · Global Business · Eller College of Management</p>
+      <p class="statement">Climate Risk Is <em>Financial Risk.</em></p>
+      <p class="bio">I'm learning to measure climate risk in global supply chains and to put capital behind the work that protects the places we depend on.</p>
+    </div>
+    <div class="hero-visual">
+      <figure class="snap snap-hero land">
+        <img src="media/photos/humphreys-summit.jpg" alt="Beck and two friends at the Humphreys Peak summit sign at sunrise" width="1100" height="825">
+        <figcaption>Summit crew, Humphreys Peak</figcaption>
+        <span class="patch" aria-hidden="true">Summit<b>12,633</b>feet</span>
+      </figure>
+    </div>
+    <div class="cover-ctas">
+      <a class="btn btn-sun" href="#map">Open the Trail Map <span aria-hidden="true">↓</span></a>
+      <a class="btn btn-ghost" href="video.html#watch"><svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path d="M1 1 L11 7 L1 13 Z" fill="currentColor"/></svg> Watch My Video</a>
+      <p class="fast"><span>In a hurry?</span><a href="media/Beck-Enquist-Resume.pdf" target="_blank" rel="noopener">Résumé PDF</a><a href="portfolio.html#tableau">Best work</a><a href="mailto:benquist2@arizona.edu">Email me</a><a href="https://www.linkedin.com/in/beck-enquist" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+  </div>
+</header>
+
+<section class="feat" id="featured" aria-labelledby="featT">
+  <div class="wrap feat-grid">
+    <a class="feat-img" href="portfolio.html#tableau"><img src="media/work/tableau-feature.jpg" alt="Profit by state and by category in the Amazon profitability dashboard in Tableau" width="924" height="462" loading="lazy"></a>
+    <div class="feat-copy">
+      <p class="eyebrow"><span class="wp">Featured work</span> <span class="ft">Tableau · individual project</span></p>
+      <h2 id="featT">Amazon Online Profitability Analysis</h2>
+      <p>A dashboard with six pages that turns $2.28M in sales into three recommendations. The same skill carries straight into climate risk, finding where costs concentrate and where margins break.</p>
+      <div class="feat-kpis"><div><b>$281,851</b><span>Total profit</span></div><div><b>12%</b><span>Profit margin</span></div><div><b>3</b><span>Recommendations</span></div></div>
+      <div class="feat-ctas"><a class="btn btn-sun" href="portfolio.html#tableau">See the Project <span aria-hidden="true">→</span></a><a class="btn btn-ghost" href="https://public.tableau.com/app/profile/beck.enquist/viz/AmazonOnlineProfitabilityAnalysis_17780388908270/HomePage" target="_blank" rel="noopener">Open in Tableau ↗</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="band light map-sec" id="map">
+  <div class="wrap">
+    <div class="map-head">
+      <div>
+        <p class="eyebrow"><span class="wp">Trail Map</span> <span class="ft">9 waypoints</span> <span>Every page on this site</span></p>
+        <h2 class="giant"><span class="script">the</span> <span>Trail Map</span></h2>
+      </div>
+      <p class="lead">Pick any waypoint, or start at the top and climb in order. Every page ends with a button to the next one, and every chip below jumps straight to that part of the page.</p>
+    </div>
+    <div class="map-curve">
+      <p class="map-k">My story in five stages · click a stage or a point</p>
+    <div class="profile rv">
+      <svg viewBox="0 0 1000 312" role="img" aria-labelledby="pft pfd">
+        <title id="pft">My life, drawn as a climb</title>
+        <desc id="pfd">A line in five stages. The trailhead rises through Tucson, my family, living in France and England, traveling the world and the move to Colorado. In the trees it drops into a valley at my skiing injury. It climbs back to a false summit in biochem, dips as I switch to finance and peaks at the summit in South Africa, with a dashed line continuing to the next climb.</desc>
+        <defs><linearGradient id="storyFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A9A5B" stop-opacity=".28"/><stop offset="1" stop-color="#8A9A5B" stop-opacity="0"/></linearGradient></defs>
+        <g class="stg-sep"><line x1="450" x2="450" y1="-6" y2="276"/><line x1="585" x2="585" y1="-6" y2="276"/><line x1="775" x2="775" y1="-6" y2="276"/><line x1="905" x2="905" y1="-6" y2="276"/></g>
+        <path class="p-area" d="M0.0,160.0 C6.7,158.3 18.3,154.0 40.0,150.0 C61.7,146.0 100.0,141.7 130.0,136.0 C160.0,130.3 190.0,122.3 220.0,116.0 C250.0,109.7 280.0,103.3 310.0,98.0 C340.0,92.7 366.7,64.7 400.0,84.0 C433.3,103.3 470.0,212.7 510.0,214.0 C550.0,215.3 605.0,105.7 640.0,92.0 C675.0,78.3 683.3,140.7 720.0,132.0 C756.7,123.3 836.7,55.3 860.0,40.0 L860,262 L0,262 Z"/>
+        <path class="p-line" d="M0.0,160.0 C6.7,158.3 18.3,154.0 40.0,150.0 C61.7,146.0 100.0,141.7 130.0,136.0 C160.0,130.3 190.0,122.3 220.0,116.0 C250.0,109.7 280.0,103.3 310.0,98.0 C340.0,92.7 366.7,64.7 400.0,84.0 C433.3,103.3 470.0,212.7 510.0,214.0 C550.0,215.3 605.0,105.7 640.0,92.0 C675.0,78.3 683.3,140.7 720.0,132.0 C756.7,123.3 836.7,55.3 860.0,40.0"/>
+        <path class="p-next" d="M860,40 C900,30 935,20 975,16"/>
+        <a href="trailhead.html#desert" aria-label="Waypoint 1, Tucson"><g class="mk"><text class="l" x="40" y="186">Tucson</text><circle cx="40" cy="150" r="13"/><text class="n" x="40" y="150">1</text></g></a>
+        <a href="trailhead.html#family" aria-label="Waypoint 2, family"><g class="mk"><text class="l" x="130" y="172">Family</text><circle cx="130" cy="136" r="13"/><text class="n" x="130" y="136">2</text></g></a>
+        <a href="trailhead.html#world" aria-label="Waypoint 3, living abroad"><g class="mk"><text class="l" x="220" y="152">Abroad</text><circle cx="220" cy="116" r="13"/><text class="n" x="220" y="116">3</text></g></a>
+        <a href="trailhead.html#world" aria-label="Waypoint 4, traveling the world"><g class="mk"><text class="l" x="310" y="134">The World</text><circle cx="310" cy="98" r="13"/><text class="n" x="310" y="98">4</text></g></a>
+        <a href="trailhead.html#desert" aria-label="Waypoint 5, Colorado"><g class="mk"><text class="l" x="400" y="58">Colorado</text><circle cx="400" cy="84" r="13"/><text class="n" x="400" y="84">5</text></g></a>
+        <a href="in-the-trees.html#top" aria-label="Waypoint 6, the dark"><g class="mk"><text class="l" x="510" y="250">The dark</text><circle cx="510" cy="214" r="13"/><text class="n" x="510" y="214">6</text></g></a>
+        <a href="false-summit.html#biochem" aria-label="Waypoint 7, biochem"><g class="mk"><text class="l" x="640" y="64">Biochem</text><circle cx="640" cy="92" r="13"/><text class="n" x="640" y="92">7</text></g></a>
+        <a href="false-summit.html#kathy" aria-label="Waypoint 8, finding finance"><g class="mk"><text class="l" x="720" y="168">Finance</text><circle cx="720" cy="132" r="13"/><text class="n" x="720" y="132">8</text></g></a>
+        <a href="summit.html#top" aria-label="Waypoint 9, South Africa"><g class="mk summit"><text class="l" x="860" y="12">South Africa</text><circle cx="860" cy="40" r="13"/><text class="n" x="860" y="40">9</text></g></a>
+        <a href="next-climb.html#top" aria-label="What comes next"><g class="mk next"><circle cx="975" cy="16" r="11"/><text class="n" x="975" y="16" style="font-size:10px">10</text></g></a>
+        <g class="stg"><a href="trailhead.html#top"><text x="225" y="304">Trailhead</text></a><a href="in-the-trees.html#top"><text x="517" y="304">In the Trees</text></a><a href="false-summit.html"><text x="680" y="304">False Summit</text></a><a href="summit.html"><text x="840" y="304">Summit</text></a><a href="next-climb.html"><text x="952" y="304">Next</text></a></g>
+      </svg>
+    </div>
+    </div>
+    <ol class="wp-list">
+      <!-- ========== WAYPOINT 1: About Me · the chips below link to sections on about.html ========== -->
+      <li class="wpc base" id="wp-about">
+        <span class="wpc-dot" aria-hidden="true">01</span>
+        <div class="wpc-card">
+          <a class="wpc-thumb" href="about.html#top" tabindex="-1" aria-hidden="true"><img src="media/art/card-about.jpg" alt="" loading="lazy" width="800" height="600"></a>
+          <div class="wpc-body">
+            <p class="wpc-tag">Start here</p>
+            <h3><a href="about.html#top">About Me <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8 H13 M8.5 3.5 L13 8 L8.5 12.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></h3>
+            <p class="wpc-d">Who I am in a few paragraphs, plus my full résumé.</p>
+            <nav class="wpc-subs" aria-label="About Me sections"><a href="about.html#hello"><i>1.1</i>Hello</a><a href="about.html#resume"><i>1.2</i>Full Résumé</a></nav>
+          </div>
+        </div>
+      </li>
+      <!-- ========== WAYPOINT 2: Personal Video · the chips below link to sections on video.html ========== -->
+      <li class="wpc base" id="wp-video">
+        <span class="wpc-dot" aria-hidden="true">02</span>
+        <div class="wpc-card">
+          <a class="wpc-thumb" href="video.html#top" tabindex="-1" aria-hidden="true"><img src="media/art/card-video.jpg" alt="" loading="lazy" width="800" height="600"></a>
+          <div class="wpc-body">
+            <p class="wpc-tag">Three minutes</p>
+            <h3><a href="video.html#top">Personal Video <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8 H13 M8.5 3.5 L13 8 L8.5 12.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></h3>
+            <p class="wpc-d">My story on the trail, from Sabino Canyon to sunrise on Humphreys Peak.</p>
+            <nav class="wpc-subs" aria-label="Personal Video sections"><a href="video.html#watch"><i>2.1</i>Watch the Video</a><a href="video.html#mountain"><i>2.2</i>Mt. Humphreys From Above</a></nav>
+          </div>
+        </div>
+      </li>
+      <!-- ========== WAYPOINT 3: Trailhead · the chips below link to sections on trailhead.html ========== -->
+      <li class="wpc th" id="wp-trailhead">
+        <span class="wpc-dot" aria-hidden="true">03</span>
+        <div class="wpc-card">
+          <a class="wpc-thumb" href="trailhead.html#top" tabindex="-1" aria-hidden="true"><img src="media/art/card-trailhead.jpg" alt="" loading="lazy" width="800" height="600"></a>
+          <div class="wpc-body">
+            <p class="wpc-tag">Stage 1 of 5</p>
+            <h3><a href="trailhead.html#top">Trailhead <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8 H13 M8.5 3.5 L13 8 L8.5 12.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></h3>
+            <p class="wpc-d">Growing up outside, a family of scientists and seeing the world.</p>
+            <nav class="wpc-subs" aria-label="Trailhead sections"><a href="trailhead.html#desert"><i>3.1</i>Growing Up Outside</a><a href="trailhead.html#family"><i>3.2</i>A Family of Scientists</a><a href="trailhead.html#world"><i>3.3</i>Around the World</a></nav>
+          </div>
+        </div>
+      </li>
+      <!-- ========== WAYPOINT 4: In the Trees · the chips below link to sections on in-the-trees.html ========== -->
+      <li class="wpc tr" id="wp-in-the-trees">
+        <span class="wpc-dot" aria-hidden="true">04</span>
+        <div class="wpc-card">
+          <a class="wpc-thumb" href="in-the-trees.html#top" tabindex="-1" aria-hidden="true"><img src="media/art/card-in-the-trees.jpg" alt="" loading="lazy" width="800" height="600"></a>
+          <div class="wpc-body">
+            <p class="wpc-tag">Stage 2 of 5</p>
+            <h3><a href="in-the-trees.html#top">In the Trees <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8 H13 M8.5 3.5 L13 8 L8.5 12.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></h3>
+            <p class="wpc-d">Breaking my back and finding my way out of the dark.</p>
+            <nav class="wpc-subs" aria-label="In the Trees sections"><a href="in-the-trees.html#accident"><i>4.1</i>The Accident</a><a href="in-the-trees.html#brought-back"><i>4.2</i>How It Shaped Me</a></nav>
+          </div>
+        </div>
+      </li>
+      <!-- ========== WAYPOINT 5: False Summit · the chips below link to sections on false-summit.html ========== -->
+      <li class="wpc fs" id="wp-false-summit">
+        <span class="wpc-dot" aria-hidden="true">05</span>
+        <div class="wpc-card">
+          <a class="wpc-thumb" href="false-summit.html#top" tabindex="-1" aria-hidden="true"><img src="media/art/card-false-summit.jpg" alt="" loading="lazy" width="800" height="600"></a>
+          <div class="wpc-body">
+            <p class="wpc-tag">Stage 3 of 5</p>
+            <h3><a href="false-summit.html#top">False Summit <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8 H13 M8.5 3.5 L13 8 L8.5 12.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></h3>
+            <p class="wpc-d">Biochem, Grandma Kathy and switching to finance at Eller.</p>
+            <nav class="wpc-subs" aria-label="False Summit sections"><a href="false-summit.html#biochem"><i>5.1</i>Biochem</a><a href="false-summit.html#kathy"><i>5.2</i>Grandma Kathy</a></nav>
+          </div>
+        </div>
+      </li>
+      <!-- ========== WAYPOINT 6: Summit · the chips below link to sections on summit.html ========== -->
+      <li class="wpc su" id="wp-summit">
+        <span class="wpc-dot" aria-hidden="true">06</span>
+        <div class="wpc-card">
+          <a class="wpc-thumb" href="summit.html#top" tabindex="-1" aria-hidden="true"><img src="media/art/card-summit.jpg" alt="" loading="lazy" width="800" height="600"></a>
+          <div class="wpc-body">
+            <p class="wpc-tag">Stage 4 of 5</p>
+            <h3><a href="summit.html#top">Summit <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8 H13 M8.5 3.5 L13 8 L8.5 12.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></h3>
+            <p class="wpc-d">Two summers working on my own in South Africa.</p>
+            <nav class="wpc-subs" aria-label="Summit sections"><a href="summit.html#south-africa"><i>6.1</i>South Africa, on My Own</a></nav>
+          </div>
+        </div>
+      </li>
+      <!-- ========== WAYPOINT 7: Who I Am · the chips below link to sections on growth.html ========== -->
+      <li class="wpc base" id="wp-growth">
+        <span class="wpc-dot" aria-hidden="true">07</span>
+        <div class="wpc-card">
+          <a class="wpc-thumb" href="growth.html#top" tabindex="-1" aria-hidden="true"><img src="media/art/card-growth.jpg" alt="" loading="lazy" width="800" height="600"></a>
+          <div class="wpc-body">
+            <p class="wpc-tag">Fall 2026</p>
+            <h3><a href="growth.html#top">Who I Am <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8 H13 M8.5 3.5 L13 8 L8.5 12.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></h3>
+            <p class="wpc-d">How I see myself, how others see me and what the data says.</p>
+            <nav class="wpc-subs" aria-label="Who I Am sections"><a href="growth.html#gap"><i>7.1</i>The Gap</a><a href="growth.html#numbers"><i>7.2</i>The Numbers</a><a href="growth.html#voices"><i>7.3</i>In Their Words</a><a href="growth.html#values"><i>7.4</i>My Values</a></nav>
+          </div>
+        </div>
+      </li>
+      <!-- ========== WAYPOINT 8: Portfolio · the chips below link to sections on portfolio.html ========== -->
+      <li class="wpc base" id="wp-portfolio">
+        <span class="wpc-dot" aria-hidden="true">08</span>
+        <div class="wpc-card">
+          <a class="wpc-thumb" href="portfolio.html#top" tabindex="-1" aria-hidden="true"><img src="media/art/card-portfolio.jpg" alt="" loading="lazy" width="800" height="600"></a>
+          <div class="wpc-body">
+            <p class="wpc-tag">Three projects</p>
+            <h3><a href="portfolio.html#top">Portfolio <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8 H13 M8.5 3.5 L13 8 L8.5 12.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></h3>
+            <p class="wpc-d">A Tableau dashboard, a team design project and my writing.</p>
+            <nav class="wpc-subs" aria-label="Portfolio sections"><a href="portfolio.html#tableau"><i>8.1</i>Tableau Dashboard</a><a href="portfolio.html#design"><i>8.2</i>Wheat Thins Deck</a><a href="portfolio.html#writing"><i>8.3</i>Writing Sample</a></nav>
+          </div>
+        </div>
+      </li>
+      <!-- ========== WAYPOINT 9: The Next Climb · the chips below link to sections on next-climb.html ========== -->
+      <li class="wpc nx" id="wp-next-climb">
+        <span class="wpc-dot" aria-hidden="true">09</span>
+        <div class="wpc-card">
+          <a class="wpc-thumb" href="next-climb.html#top" tabindex="-1" aria-hidden="true"><img src="media/art/card-next-climb.jpg" alt="" loading="lazy" width="800" height="600"></a>
+          <div class="wpc-body">
+            <p class="wpc-tag">Stage 5 of 5</p>
+            <h3><a href="next-climb.html#top">The Next Climb <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8 H13 M8.5 3.5 L13 8 L8.5 12.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></h3>
+            <p class="wpc-d">Where I am going next and why sustainability finance.</p>
+            <nav class="wpc-subs" aria-label="The Next Climb sections"><a href="next-climb.html#going"><i>9.1</i>Where I'm Going</a><a href="next-climb.html#why"><i>9.2</i>Why Sustainability Finance</a></nav>
+          </div>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="bg" aria-hidden="true"></div>
+  <canvas class="topo" data-topo="contact" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <p class="eyebrow"><span class="wp" style="color:var(--ember)">Summit</span> <span class="ft">12,633 ft</span> <span>Contact</span></p>
+    <h2 class="giant"><span class="line1">Let's <span class="script">work</span></span> <span>Together</span></h2>
+    <p class="lead">If your work sits where climate, supply chains and finance meet, I'd value twenty minutes to talk about climate risk research, mentorship or a summer 2027 internship. Email is the fastest way to reach me.</p>
+    <div class="links">
+      <div class="link-card">
+        <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+        <span class="tx"><small>Email</small><strong id="emailText">benquist2@arizona.edu</strong></span>
+        <button class="copy" id="copyEmail" type="button">Copy</button>
+      </div>
+      <a class="link-card" href="media/Beck-Enquist-Resume.pdf" target="_blank" rel="noopener">
+        <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.5h8l4 4v15H6z M14 2.5v4h4 M9 12h6 M9 15.5h6 M9 19h4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+        <span class="tx"><small>Résumé ↓</small><strong>One page PDF</strong></span>
+      </a>
+      <a class="link-card" href="https://www.linkedin.com/in/beck-enquist" target="_blank" rel="noopener">
+        <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11Z"/></svg></span>
+        <span class="tx"><small>LinkedIn ↗</small><strong>Beck Enquist</strong></span>
+      </a>
+      <a class="link-card" href="https://public.tableau.com/app/profile/beck.enquist" target="_blank" rel="noopener">
+        <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v6M9 5h6M12 16v6M9 19h6M4 9v6M1 12h6M20 9v6M17 12h6M7.5 6.5v3M6 8h3M16.5 14.5v3M15 16h3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        <span class="tx"><small>Tableau Public ↗</small><strong>public.tableau.com · beck.enquist</strong></span>
+      </a>
+    </div>
+    <div class="footer">
+      <span>© 2026 Beck Enquist · Tucson, Arizona</span>
+      <span class="mono">Photos by Beck Enquist, his friends and family. Backcountry ski photo by Steamboat Powdercats. Illustrations made for this site. Video aerials from Google Earth, Relive and Pexels.</span>
+    </div>
+  </div>
+</section>
+</main>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* mobile menu */
+  var btn=document.getElementById('menuBtn'), list=document.getElementById('navList');
+  btn.addEventListener('click',function(){var o=list.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false');btn.textContent=o?'Close':'Menu';});
+  list.addEventListener('click',function(e){if(e.target.tagName==='A'){list.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.textContent='Menu';}});
+
+  /* reveal: only content that starts below the first screen is hidden, then fades up when reached */
+  if(!reduce && 'IntersectionObserver' in window){
+    var vh=window.innerHeight;
+    var items=[].slice.call(document.querySelectorAll('.rv, .chart'));
+    var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.remove('pre');ro.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    items.forEach(function(el){if(el.getBoundingClientRect().top>vh*0.92){el.classList.add('pre');ro.observe(el);}});
+  }
+
+  /* ascent tracker: Humphreys Peak Trail elevation profile (mile, feet). Sections sit at real waypoints. */
+  var PROF=[[0,9300],[0.4,9420],[0.8,9600],[1.2,9820],[1.6,10080],[1.8,10200],[2.2,10480],[2.6,10850],[3.0,11300],[3.2,11560],[3.4,11800],[3.6,11900],[3.8,12000],[4.0,12150],[4.2,12270],[4.33,12185],[4.45,12300],[4.55,12400],[4.68,12520],[4.8,12633]];
+  var MILES=4.8, TREELINE=11400;
+  var WPS=[{id:'top',lab:'Trailhead',m:0,nav:null},{id:'map',lab:'Trail Map',m:0.6,nav:null,minor:1},{id:'wp-about',lab:'About',m:1.0,nav:null,minor:1},{id:'wp-video',lab:'Video',m:1.4,nav:null,minor:1},{id:'wp-trailhead',lab:'My Story',m:1.8,nav:null},{id:'wp-in-the-trees',lab:'Trees',m:2.6,nav:null,minor:1},{id:'wp-false-summit',lab:'False Summit',m:3.4,nav:null,minor:1},{id:'wp-summit',lab:'Summit',m:3.9,nav:null,minor:1},{id:'wp-growth',lab:'Who I Am',m:4.2,nav:null},{id:'wp-portfolio',lab:'Portfolio',m:4.45,nav:null,minor:1},{id:'wp-next-climb',lab:'Next',m:4.62,nav:null,minor:1},{id:'contact',lab:'Summit',m:4.8,nav:null}];
+  var NAMES={top:'Cover','map':'Trail Map','wp-about':'About Me','wp-video':'Personal Video','wp-trailhead':'Trailhead','wp-in-the-trees':'In the Trees','wp-false-summit':'False Summit','wp-summit':'Summit','wp-growth':'Who I Am','wp-portfolio':'Portfolio','wp-next-climb':'The Next Climb',contact:'Contact'};
+  var navLinks={}; [].slice.call(document.querySelectorAll('.nav li a')).forEach(function(a){navLinks[a.getAttribute('href').slice(1)]=a;});
+  function elevAt(m){if(m<=0)return PROF[0][1];for(var i=1;i<PROF.length;i++){if(m<=PROF[i][0]){var a=PROF[i-1],b=PROF[i];return a[1]+(m-a[0])/(b[0]-a[0])*(b[1]-a[1]);}}return PROF[PROF.length-1][1];}
+  var mapEl=document.getElementById('trMap'), ftEl=document.getElementById('trFt'), secEl=document.getElementById('trSec'), barEl=document.getElementById('trBar');
+  var G={}, NS='http://www.w3.org/2000/svg';
+  function rnd(seed){var x=Math.sin(seed*9301+49297)*233280;return x-Math.floor(x);}
+  function smooth(pts){var d='M'+pts[0][0].toFixed(1)+','+pts[0][1].toFixed(1);for(var i=0;i<pts.length-1;i++){var p0=pts[i-1]||pts[i],p1=pts[i],p2=pts[i+1],p3=pts[i+2]||p2;d+=' C'+(p1[0]+(p2[0]-p0[0])/6).toFixed(1)+','+(p1[1]+(p2[1]-p0[1])/6).toFixed(1)+' '+(p2[0]-(p3[0]-p1[0])/6).toFixed(1)+','+(p2[1]-(p3[1]-p1[1])/6).toFixed(1)+' '+p2[0].toFixed(1)+','+p2[1].toFixed(1);}return d;}
+  function build(){
+    var W=mapEl.clientWidth, H=mapEl.clientHeight; if(!W||!H)return;
+    var small=W<520, padL=small?6:8, sumX=W*(small?0.9:0.88), top=small?8:13, bot=H-5;
+    function X(m){return padL+m/MILES*(sumX-padL);}
+    function Y(e){return bot-(e-9150)/(12700-9150)*(bot-top);}
+    G.X=X; G.Y=Y; G.W=W; G.H=H; G.sumX=sumX;
+    var trail=PROF.map(function(p){return [X(p[0]),Y(p[1])];});
+    var right=[[sumX+(W-sumX)*0.22,Y(12380)],[sumX+(W-sumX)*0.5,Y(11550)],[sumX+(W-sumX)*0.78,Y(10600)],[W,Y(10050)]];
+    var ridge=trail.concat(right);
+    var mtn=smooth(ridge)+' L'+W+','+H+' L0,'+H+' Z';
+    var back=smooth([[0,Y(9950)],[W*.1,Y(10350)],[W*.2,Y(10200)],[W*.32,Y(10950)],[W*.42,Y(11450)],[W*.5,Y(11150)],[W*.6,Y(12000)],[W*.68,Y(11600)],[W*.76,Y(11880)],[W*.84,Y(11500)],[W*.95,Y(11700)],[W,Y(11400)]])+' L'+W+','+H+' L0,'+H+' Z';
+    var far=smooth([[0,Y(10500)],[W*.14,Y(10900)],[W*.27,Y(10600)],[W*.38,Y(11500)],[W*.47,Y(11250)],[W*.57,Y(12300)],[W*.64,Y(11900)],[W*.73,Y(12450)],[W*.8,Y(12000)],[W*.9,Y(12100)],[W,Y(11800)]])+' L'+W+','+H+' L0,'+H+' Z';
+    var trees='';
+    var tm=3.08, step=small?11:8, k=0;
+    for(var x=X(0.12); x<X(tm); x+=step){k++;var m=(x-padL)/(sumX-padL)*MILES, y0=Y(elevAt(m));var dep=4+rnd(k)*Math.min(18,bot-y0-2), h=5+rnd(k+7)*5, w=2.4+rnd(k+3)*1.6, xx=x+rnd(k+11)*4-2, by=y0+dep; if(by>H-1)continue; trees+='M'+xx.toFixed(1)+','+(by-h).toFixed(1)+' L'+(xx+w).toFixed(1)+','+by.toFixed(1)+' L'+(xx-w).toFixed(1)+','+by.toFixed(1)+' Z ';}
+    var tY=Y(TREELINE), sunX=sumX+(W-sumX)*(small?0.6:0.74);
+    var h='';
+    h+='<svg viewBox="0 0 '+W+' '+H+'" width="'+W+'" height="'+H+'">';
+    h+='<defs>'+
+      '<radialGradient id="trDawn" cx="'+(sunX/W).toFixed(3)+'" cy="1" r="0.9"><stop offset="0" stop-color="#E9A23B" stop-opacity=".55"/><stop offset=".45" stop-color="#C8743A" stop-opacity=".18"/><stop offset="1" stop-color="#0D1912" stop-opacity="0"/></radialGradient>'+
+      '<linearGradient id="trMtn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#244330"/><stop offset="1" stop-color="#132719"/></linearGradient>'+
+      '<linearGradient id="trSnow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F3EC" stop-opacity=".55"/><stop offset="1" stop-color="#F7F3EC" stop-opacity="0"/></linearGradient>'+
+      '<clipPath id="trClipSky"><rect x="0" y="-40" width="'+W+'" height="'+(H+40)+'"/></clipPath>'+'<clipPath id="trClipM"><path d="'+mtn+'"/></clipPath>'+
+      '<clipPath id="trClipDone"><rect id="trDoneR" x="0" y="-20" width="0" height="'+(H+40)+'"/></clipPath>'+
+      '<filter id="trGlow" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="2.2"/></filter>'+
+    '</defs>';
+    h+='<rect id="trSky" x="0" y="0" width="'+W+'" height="'+H+'" fill="url(#trDawn)" opacity="0.15"/>';
+    h+='<g clip-path="url(#trClipSky)">';h+='<circle id="trSunGlow" cx="'+sunX.toFixed(1)+'" cy="'+(H-2)+'" r="22" fill="#E9A23B" opacity=".18"/>';
+    h+='<circle id="trSun" cx="'+sunX.toFixed(1)+'" cy="'+(H-2)+'" r="7.5" fill="#F2B95A"/>';
+    h+='</g>';h+='<path d="'+far+'" fill="#B4C08A" opacity=".09"/>';
+    h+='<path d="'+back+'" fill="#B4C08A" opacity=".15"/>';
+    h+='<path d="'+mtn+'" fill="url(#trMtn)"/>';
+    h+='<g clip-path="url(#trClipM)"><rect x="0" y="0" width="'+W+'" height="'+Y(12080).toFixed(1)+'" fill="url(#trSnow)"/>'+
+       '<path d="'+trees+'" fill="#0D1912" opacity=".75"/>'+
+       '<rect clip-path="url(#trClipDone)" x="0" y="0" width="'+W+'" height="'+H+'" fill="#E7DED0" opacity=".07"/></g>';
+    h+='<line x1="0" x2="'+W+'" y1="'+tY.toFixed(1)+'" y2="'+tY.toFixed(1)+'" stroke="rgba(231,222,208,.16)" stroke-dasharray="2 5"/>';
+    h+='<text class="tl-lab" x="'+(X(0.32)).toFixed(1)+'" y="'+(tY-4).toFixed(1)+'">TREELINE · 11,400 FT</text>';
+    var tp=smooth(trail);
+    h+='<path d="'+tp+'" fill="none" stroke="#B4C08A" stroke-opacity=".55" stroke-width="1.6" stroke-dasharray="3 4"/>';
+    h+='<g clip-path="url(#trClipDone)"><path d="'+tp+'" fill="none" stroke="#E9A23B" stroke-width="4" opacity=".45" filter="url(#trGlow)"/><path d="'+tp+'" fill="none" stroke="#E7DED0" stroke-width="2.2" stroke-linecap="round"/></g>';
+    WPS.forEach(function(w,i){
+      var x=X(w.m), y=Y(elevAt(w.m)), sum=w.id==='contact', fh=sum?17:(w.minor?8:13), labelAbove=y>H*0.48;
+      var col=sum?'#E9A23B':'#B4C08A';
+      h+='<g class="wp" data-i="'+i+'"><circle cx="'+x.toFixed(1)+'" cy="'+(y-8).toFixed(1)+'" r="13" fill="transparent"/>'+
+        '<line x1="'+x.toFixed(1)+'" y1="'+y.toFixed(1)+'" x2="'+x.toFixed(1)+'" y2="'+(y-fh).toFixed(1)+'" stroke="#E7DED0" stroke-width="1.2"/>'+
+        '<path class="pen" d="M'+x.toFixed(1)+','+(y-fh).toFixed(1)+' l'+(sum?11:(w.minor?5:8))+','+(sum?3.5:(w.minor?1.9:2.8))+' l-'+(sum?11:(w.minor?5:8))+','+(sum?3.5:(w.minor?1.9:2.8))+' Z" fill="'+col+'"'+(w.minor?' opacity=".7"':'')+'/>'+
+        '<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="2.4" fill="#0D1912" stroke="#E7DED0" stroke-width="1.2"/>'+
+        (w.minor?'':'<text x="'+(sum?x+9:x).toFixed(1)+'" y="'+(sum?(y+15):(labelAbove?(y-fh-5):(y+14))).toFixed(1)+'" text-anchor="'+(i===0||sum?'start':'middle')+'">'+w.lab+'</text>')+'</g>';
+    });
+    h+='<line id="trHair" x1="0" x2="0" y1="0" y2="'+H+'" stroke="rgba(233,162,59,.35)" stroke-dasharray="2 3"/>';
+    h+='<circle id="trRing" class="hk-ring" cx="0" cy="0" r="9" fill="#E9A23B" opacity=".5"/>';
+    h+='<circle id="trHiker" cx="0" cy="0" r="5.5" fill="#E9A23B" stroke="#0D1912" stroke-width="2"/>';
+    h+='</svg>';
+    mapEl.innerHTML=h;
+    G.done=document.getElementById('trDoneR'); G.hk=document.getElementById('trHiker'); G.ring=document.getElementById('trRing'); G.hair=document.getElementById('trHair');
+    G.sun=document.getElementById('trSun'); G.sunG=document.getElementById('trSunGlow'); G.sky=document.getElementById('trSky');
+    G.wps=[].slice.call(mapEl.querySelectorAll('.wp'));
+    G.wps.forEach(function(g){g.addEventListener('click',function(){var el=document.getElementById(WPS[+g.getAttribute('data-i')].id);if(el)el.scrollIntoView({behavior:reduce?'auto':'smooth'});});});
+    if(reduce&&G.ring)G.ring.style.display='none';
+  }
+  function absTop(el){return el.getBoundingClientRect().top+window.scrollY;}
+  var ticking=false;
+  function prog(){
+    if(!G.X){ticking=false;return;}
+    var de=document.documentElement, max=de.scrollHeight-window.innerHeight, probe=window.scrollY+window.innerHeight*0.38;
+    var tops=WPS.map(function(w){var el=document.getElementById(w.id);return el?absTop(el):0;}); tops[0]=window.innerHeight*0.38;
+    var i=0; for(var k=0;k<WPS.length;k++){if(tops[k]<=probe)i=k;}
+    var m;
+    if(max>0&&window.scrollY>=max-2){m=MILES;i=WPS.length-1;}
+    else if(i>=WPS.length-1){m=MILES;}
+    else {var t=(probe-tops[i])/Math.max(1,tops[i+1]-tops[i]);t=Math.min(1,Math.max(0,t));m=WPS[i].m+t*(WPS[i+1].m-WPS[i].m);}
+    var e=elevAt(m), x=G.X(m), y=G.Y(e), pr=(e-9300)/3333;
+    G.done.setAttribute('width',x.toFixed(1));
+    G.hk.setAttribute('cx',x.toFixed(1)); G.hk.setAttribute('cy',y.toFixed(1));
+    G.ring.setAttribute('cx',x.toFixed(1)); G.ring.setAttribute('cy',y.toFixed(1));
+    G.hair.setAttribute('x1',x.toFixed(1)); G.hair.setAttribute('x2',x.toFixed(1)); G.hair.setAttribute('y1',(y+6).toFixed(1));
+    var sy=(G.H-2)-pr*((G.H-2)-(G.Y(12633)-2));
+    G.sun.setAttribute('cy',sy.toFixed(1)); G.sunG.setAttribute('cy',sy.toFixed(1)); G.sunG.setAttribute('r',((G.W<520?10:18)+pr*(G.W<520?8:14)).toFixed(1)); G.sunG.setAttribute('opacity',(0.12+pr*0.22).toFixed(2));
+    G.sky.setAttribute('opacity',(0.12+pr*0.75).toFixed(2));
+    G.wps.forEach(function(g,k){g.classList.toggle('passed',k<=i);g.classList.toggle('now',k===i);});
+    ftEl.textContent=Math.round(e).toLocaleString('en-US')+' ft';
+    secEl.innerHTML=NAMES[WPS[i].id]+'<em class="mi"> · mile '+m.toFixed(1)+' of 4.8</em>';
+    barEl.style.width=(pr*100).toFixed(1)+'%';
+    var nav=WPS[i].nav; Object.keys(navLinks).forEach(function(id){navLinks[id].classList.toggle('active',id===nav);});
+    ticking=false;
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(prog);}},{passive:true});
+  var rz; window.addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(function(){build();prog();drawAll();},150);});
+  window.addEventListener('load',function(){build();prog();});
+  build(); prog();
+
+  /* copy email */
+  var cb=document.getElementById('copyEmail'), em=document.getElementById('emailText');
+  cb.addEventListener('click',function(){
+    var done=function(){cb.textContent='Copied';setTimeout(function(){cb.textContent='Copy';},1600);};
+    var fb=function(){var r=document.createRange();r.selectNodeContents(em);var s=window.getSelection();s.removeAllRanges();s.addRange(r);cb.textContent='Selected';setTimeout(function(){cb.textContent='Copy';},1600);};
+    try{navigator.clipboard.writeText(em.textContent).then(done,fb);}catch(e){fb();}
+  });
+
+  /* topographic contour lines (marching squares over gaussian peaks) */
+  function topo(c){
+    var kind=c.getAttribute('data-topo'), dpr=Math.min(2,window.devicePixelRatio||1), w=c.clientWidth, h=c.clientHeight; if(!w||!h)return;
+    c.width=Math.round(w*dpr); c.height=Math.round(h*dpr);
+    var x=c.getContext('2d'); x.setTransform(dpr,0,0,dpr,0,0); x.clearRect(0,0,w,h);
+    var peaks= kind==='hero' ? [[.86,.30,.30,1],[.58,.80,.18,.55],[1.0,.95,.2,.5],[.18,1.1,.22,.4]] : [[.22,.55,.28,1],[.48,.95,.20,.6],[.05,.15,.18,.5],[.85,.85,.25,.45]];
+    var S=Math.max(w,h);
+    function f(px,py){var u=px/S,vv=py/S,z=0;for(var i=0;i<peaks.length;i++){var p=peaks[i],dx=u-p[0]*w/S,dy=vv-p[1]*h/S;z+=p[3]*Math.exp(-(dx*dx+dy*dy)/(2*p[2]*p[2]));}return z+0.025*Math.sin(u*23+vv*7)+0.02*Math.cos(vv*19-u*5);}
+    var step=10, cols=Math.ceil(w/step)+1, rows=Math.ceil(h/step)+1, g=new Float32Array(cols*rows);
+    for(var j=0;j<rows;j++)for(var i=0;i<cols;i++)g[j*cols+i]=f(i*step,j*step);
+    x.lineWidth=1;
+    for(var L=0.08;L<1.4;L+=0.075){
+      x.strokeStyle= kind==='hero' ? 'rgba(138,154,91,'+(0.09+L*0.07)+')' : 'rgba(231,222,208,'+(0.05+L*0.04)+')';
+      x.beginPath();
+      for(var j2=0;j2<rows-1;j2++)for(var i2=0;i2<cols-1;i2++){
+        var a=g[j2*cols+i2],b=g[j2*cols+i2+1],cc=g[(j2+1)*cols+i2+1],d=g[(j2+1)*cols+i2];
+        var idx=(a>L?8:0)|(b>L?4:0)|(cc>L?2:0)|(d>L?1:0); if(idx===0||idx===15)continue;
+        var X=i2*step,Y=j2*step, lp=function(p,q){return (L-p)/(q-p);};
+        var T=[X+step*lp(a,b),Y], R=[X+step,Y+step*lp(b,cc)], B=[X+step*lp(d,cc),Y+step], Lf=[X,Y+step*lp(a,d)];
+        var segs={1:[[Lf,B]],2:[[B,R]],3:[[Lf,R]],4:[[T,R]],5:[[Lf,T],[B,R]],6:[[T,B]],7:[[Lf,T]],8:[[Lf,T]],9:[[T,B]],10:[[T,R],[Lf,B]],11:[[T,R]],12:[[Lf,R]],13:[[B,R]],14:[[Lf,B]]}[idx];
+        for(var s=0;s<segs.length;s++){x.moveTo(segs[s][0][0],segs[s][0][1]);x.lineTo(segs[s][1][0],segs[s][1][1]);}
+      }
+      x.stroke();
+    }
+  }
+  var canv=[].slice.call(document.querySelectorAll('canvas.topo'));
+  function drawAll(){canv.forEach(topo);}
+  drawAll();
+})();
+</script>
+
+</body>
+</html>

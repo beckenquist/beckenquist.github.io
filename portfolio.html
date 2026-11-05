@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio · Beck Enquist</title>
+<meta name="description" content="Portfolio, part of Beck Enquist's professional persona site.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230D1912'/%3E%3Cpath d='M4 25 L13 10 L17 16 L21 8 L28 25 Z' fill='none' stroke='%23E7DED0' stroke-width='2.2' stroke-linejoin='round'/%3E%3Ccircle cx='21' cy='8' r='2.6' fill='%23E9A23B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@500;600&family=Mrs+Saint+Delafield&family=Montserrat:wght@500;600;700;800;900&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pages.css">
+</head>
+<body class="subpage">
+<div class="top" id="topbar">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html" aria-label="Beck Enquist, back to the cover">
+        <svg width="26" height="20" viewBox="0 0 26 20" aria-hidden="true"><path d="M1 19 L9.5 6 L13 11 L16.5 4 L25 19 Z" fill="none" stroke="#E7DED0" stroke-width="1.8" stroke-linejoin="round"/><circle cx="16.5" cy="4" r="2.4" fill="#E9A23B"/></svg>
+        Beck Enquist
+      </a>
+      <div class="nav-right">
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navList">Menu</button>
+        <ul id="navList"><li><a href="about.html">About</a></li><li><a href="video.html">Video</a></li><li><a href="trailhead.html">My Story</a></li><li><a href="growth.html">Who I Am</a></li><li><a href="portfolio.html" class="active">Portfolio</a></li><li><a href="next-climb.html">Next Climb</a></li></ul>
+        <a class="cta" href="index.html#contact">Let's Talk</a>
+      </div>
+    </nav>
+  </div>
+  <div class="subbar">
+    <div class="wrap">
+      <a class="back" href="index.html#map"><svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8 H3 M7.5 3.5 L3 8 L7.5 12.5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Trail Map</span></a>
+      <nav class="subtabs" aria-label="Sections on this page"><a href="#tableau"><i>01</i>Tableau Dashboard</a><a href="#design"><i>02</i>Wheat Thins Deck</a><a href="#writing"><i>03</i>Writing Sample</a></nav>
+    </div>
+  </div>
+</div>
+<main>
+<header class="sub-hero" id="top">
+  <canvas class="topo" aria-hidden="true"></canvas>
+  <div class="wrap sub-hero-grid">
+    <div>
+      <p class="eyebrow"><span class="wp">Waypoint 7</span> <span class="ft">12,300 ft</span> <span>Go deeper</span></p>
+      <h1 class="giant"><span class="script">my</span> <span>Portfolio</span></h1>
+      <p class="lead">Every project in full, with how I built it and what I took from it.</p>
+      <nav class="toc-mini" aria-label="On this page"><a href="#tableau"><i>01</i>Tableau Dashboard</a><a href="#design"><i>02</i>Wheat Thins Deck</a><a href="#writing"><i>03</i>Writing Sample</a></nav>
+    </div>
+  </div>
+  
+</header>
+
+<!-- ========== SECTION 1: Tableau Dashboard · copy this whole <section> block to add another, then add a matching link to the tab bar near the top ========== -->
+<section class="chap" id="tableau">
+  <div class="wrap">
+    <div class="chap-head"><span class="chap-num">01</span><div><p class="chap-k">Technology sample · individual work</p><h2>Amazon Online Profitability Analysis</h2></div></div>
+    <div class="chap-grid">
+      <div class="proj-media" style="display:grid;gap:14px">        <a class="dash" href="https://public.tableau.com/app/profile/beck.enquist/viz/AmazonOnlineProfitabilityAnalysis_17780388908270/HomePage" target="_blank" rel="noopener" aria-label="Open the Amazon Online Profitability Analysis dashboard on Tableau Public">
+          <img src="media/work/tableau-overview.jpg" alt="Overview page of the Tableau dashboard showing total profit of $281,851 on $2,276,139 in revenue, a 12% margin, a 15.66% average discount, a profit map by state, profit by category, revenue versus profit by subcategory and monthly profit trends" width="924" height="748" loading="lazy">
+          <span class="dash-cta">Explore the Interactive Dashboard <span aria-hidden="true">↗</span></span>
+        </a>        <div class="dash-kpis" aria-label="Dashboard headline numbers">
+          <div><b>$281,851</b><span>Total profit</span></div>
+          <div><b>$2.28M</b><span>Total revenue</span></div>
+          <div><b>12%</b><span>Profit margin</span></div>
+          <div><b>15.66%</b><span>Average discount</span></div>
+        </div>
+</div>
+      <div class="prose" style="font-size:16px"><p>I built this to practice taking a big dataset all the way from charts to decisions. Each page answers one question, and the last one turns the findings into three recommendations a manager could actually act on.</p><ul class="finds">
+          <li><b>Heavy discounting appears to cut into profit.</b> I recommend targeted discounts instead of blanket ones.<span class="sf"><i>Sustainability lens</i>Capital works the same way. Directing it to the projects with the most impact beats spreading it evenly.</span></li>
+          <li><b>Furniture lags.</b> It earned $18,059 in profit, compared with $143,957 for Technology, and several Furniture subcategories lose money.<span class="sf"><i>Sustainability lens</i>Finding the weak links in a product line is how investors find the holdings most exposed to climate risk.</span></li>
+          <li><b>Profit is uneven by region.</b> California earned $74,632, while Texas lost $25,562.<span class="sf"><i>Sustainability lens</i>Climate risk is uneven by region too. Mapping it state by state is how lenders and insurers start to price it.</span></li>
+        </ul><p class="tie">Sustainability finance runs on this skill. Finding where costs concentrate and where margins break is how you find where climate risk will hit a supply chain hardest, and where money can do the most good.</p></div>
+    </div>
+  </div>
+</section>
+<!-- ========== SECTION 2: Wheat Thins Deck · copy this whole <section> block to add another, then add a matching link to the tab bar near the top ========== -->
+<section class="chap" id="design">
+  <div class="wrap">
+    <div class="chap-head"><span class="chap-num">02</span><div><p class="chap-k">Visual design sample · Team 033</p><h2>From Whiteboard to Final Deck</h2></div></div>
+    <div class="chap-grid">
+      <div class="proj-media" style="display:grid;gap:14px">
+        <div class="reel" id="reel">
+          <img class="on" src="media/work/design-whiteboard.jpg" alt="Whiteboard sketch of the Wheat Thins communication plan showing the reputation gap, two recommendations and the goal of rebuilding trust" data-cap="1 · Whiteboard. We mapped the story first, from Wheat Thins' reputation gap to the trust the brand needs to rebuild.">
+          <img src="media/work/design-storyboard.jpg" alt="Handwritten BCOM 314 communication plan storyboard for Team 33" loading="lazy" data-cap="2 · Storyboard. The BCOM 314 storyboard turned the sketch into an argument built slide by slide, with the value proposition up front.">
+          <img src="media/work/design-deck-title.jpg" alt="Title slide reading Feels Good Again, Communication and Brand Recovery Strategy" loading="lazy" data-cap="3 · Final deck. Feels Good Again, a communication and brand recovery strategy of 31 slides built in Canva.">
+          <img src="media/work/design-deck-agenda.jpg" alt="Agenda slide with the Wheat Thins 80th anniversary logo listing situation, background, analysis, recommendations and response" loading="lazy" data-cap="4 · The agenda follows the storyboard through situation, background, analysis, recommendations and response.">
+          <img src="media/work/design-deck-closing.jpg" alt="Illustrated closing slide reading A Brand You Can Trust" loading="lazy" data-cap="5 · The closing slide lands the goal of the plan, a brand you can trust.">
+        </div>
+        <div class="reel-thumbs" id="reelThumbs">
+          <button type="button" class="on" aria-label="Show the whiteboard sketch"><i>1</i>Whiteboard</button>
+          <button type="button" aria-label="Show the storyboard"><i>2</i>Storyboard</button>
+          <button type="button" aria-label="Show the title slide"><i>3</i>Title Slide</button>
+          <button type="button" aria-label="Show the agenda slide"><i>4</i>Agenda</button>
+          <button type="button" aria-label="Show the closing slide"><i>5</i>Closing</button>
+        </div>
+        <p class="reel-cap" id="reelCap" aria-live="polite">1 · Whiteboard. We mapped the story first, from Wheat Thins' reputation gap to the trust the brand needs to rebuild.</p>
+      </div>
+      <div class="prose" style="font-size:16px"><p>A team project with Team 033 for BCOM 314, building a communication and brand recovery strategy for Wheat Thins. We planned the story on a whiteboard, mapped it onto the storyboard and built the final deck of 31 slides in Canva.</p><p><strong>My part.</strong> I opened and closed our presentations. I delivered the introduction that framed Wheat Thins' trust gap and what we would cover, and I gave the closing of our final pitch, built around three ideas, be heard, be remembered and be seen, and ending on the line "Because trust is part of the product."</p></div>
+    </div>
+  </div>
+</section>
+<!-- ========== SECTION 3: Writing Sample · copy this whole <section> block to add another, then add a matching link to the tab bar near the top ========== -->
+<section class="chap" id="writing">
+  <div class="wrap">
+    <div class="chap-head"><span class="chap-num">03</span><div><p class="chap-k">Written sample · individual work</p><h2>Why Sustainability Finance</h2></div></div>
+    <div class="chap-grid">
+      <div><blockquote class="w-doc">
+          <p class="w-meta">Beck Enquist · Reflection · Professional Goals · Oct. 2026</p>
+          <p>As I think about my professional goals at the moment, I immediately think of finding an industry that calls to me the most. While I find many things interesting and could see myself having a career in them, I want to find an industry that gives me meaning and purpose. I say that because my parents are both in careers where they tell me they feel like they have not worked a day in their lives. I want to find something like that. I plan to do that by exploring all the doors that are offered to me, opening every single one, and not feeling confined by a certain career path.</p>
+          <p>The paths that interest me most now align with my interests. I love the outdoors, the environment, and things outside. That's why the growing career field of environmental sustainability finance really fascinates me. It focuses on directing capital and investments toward environmental sustainability projects and initiatives that protect the natural world. It also interests me because the career path is taking off internationally, outside the United States. I really want to work in a career field that takes me around the world to experience and meet people and cultures. Because of that, my ultimate career goal right now is to go to graduate school!</p>
+        </blockquote></div>
+      <div class="prose" style="font-size:16px"><p>A reflection on my career direction, written for BCOM 314 in October 2026.</p></div>
+    </div>
+  </div>
+</section>
+<section class="next-page">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--moss-lt)"><span class="wp">Keep climbing</span></p>
+    <p class="giant"><span>Next Stop</span></p>
+    <div class="row"><a class="btn btn-sun" href="next-climb.html#top">Next page · The Next Climb <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8 H13 M8.5 3.5 L13 8 L8.5 12.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a><a class="btn btn-ghost" href="index.html#map">Back to the Trail Map</a></div>
+    <div class="footer"><span>© 2026 Beck Enquist · Tucson, Arizona</span><span class="mono">Photos by Beck Enquist, his friends and family. Backcountry ski photo by Steamboat Powdercats. Illustrations made for this site.</span></div>
+  </div>
+</section>
+</main>
+<script>
+(function(){
+  try{if('scrollRestoration' in history)history.scrollRestoration='manual';}catch(e){}
+  function toTop(){var h=location.hash;if(!h||h==='#top'){window.scrollTo(0,0);var t=document.getElementById('top');if(t&&t.scrollIntoView)t.scrollIntoView({block:'start'});}else{var el=document.getElementById(h.slice(1));if(el&&el.scrollIntoView)el.scrollIntoView({block:'start'});}}
+  toTop();window.addEventListener('load',toTop);
+  var btn=document.getElementById('menuBtn'), list=document.getElementById('navList');
+  if(btn){btn.addEventListener('click',function(){var o=list.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false');btn.textContent=o?'Close':'Menu';});
+  list.addEventListener('click',function(e){if(e.target.tagName==='A'){list.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.textContent='Menu';}});}
+  var tabs=[].slice.call(document.querySelectorAll('.subtabs a')), bar=document.querySelector('.subtabs');
+  var secs=tabs.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  var cur=-1, tick=false;
+  function spy(){
+    var head=document.getElementById('topbar').offsetHeight+60, i=-1;
+    secs.forEach(function(s,k){if(s&&s.getBoundingClientRect().top<=head)i=k;});
+    if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)i=secs.length-1;
+    if(i!==cur){cur=i;tabs.forEach(function(a,k){a.classList.toggle('active',k===i);});
+      if(i>=0&&bar){var a=tabs[i];bar.scrollLeft=a.offsetLeft-bar.clientWidth/2+a.clientWidth/2;}}
+    tick=false;
+  }
+  window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(spy);}},{passive:true});
+  spy();
+  var v=document.getElementById('pv'), vp=document.getElementById('vplay');
+  var qt=parseFloat((location.search.match(/[?&]t=([0-9.]+)/)||[])[1]);
+  if(v&&qt>0){var seek=function(){try{v.currentTime=qt;}catch(e){}v.controls=true;if(vp)vp.hidden=true;};if(v.readyState>0)seek();else v.addEventListener('loadedmetadata',seek,{once:true});}
+  if(v&&vp){
+    var start=function(t){v.controls=true;vp.hidden=true;if(typeof t==='number'){try{v.currentTime=t;}catch(e){}}var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});};
+    vp.addEventListener('click',function(){start();});
+    [].slice.call(document.querySelectorAll('.chapter')).forEach(function(b){b.addEventListener('click',function(){start(parseFloat(b.getAttribute('data-t')));});});
+  }
+  var reel=[].slice.call(document.querySelectorAll('#reel img')), thumbs=[].slice.call(document.querySelectorAll('#reelThumbs button')), cap=document.getElementById('reelCap');
+  if(reel.length){thumbs.forEach(function(t,k){t.addEventListener('click',function(){reel.forEach(function(im,j){im.classList.toggle('on',j===k);});thumbs.forEach(function(x,j){x.classList.toggle('on',j===k);});cap.textContent=reel[k].getAttribute('data-cap');});});}
+  var cb=document.getElementById('copyEmail'), em=document.getElementById('emailText');
+  if(cb){cb.addEventListener('click',function(){var done=function(){cb.textContent='Copied';setTimeout(function(){cb.textContent='Copy';},1600);};try{navigator.clipboard.writeText(em.textContent).then(done,function(){});}catch(e){}});}
+})();
+</script>
+</body>
+</html>
