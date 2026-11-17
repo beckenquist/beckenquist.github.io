@@ -209,3 +209,6 @@
 .w-wide .w-body{columns:2 340px;column-gap:clamp(28px,4vw,56px)}
 .w-wide .w-body p{font-size:16px;line-height:1.75;margin:0 0 1em}
 .w-wide .w-body p:last-child{margin-bottom:0}
+
+/* thank you note to the South Africa teams */
+.prose .thanks{font-family:var(--hand);font-size:clamp(21px,2vw,25px);line-height:1.35;color:var(--forest);border-top:1px dashed var(--line-lt);padding-top:16px;margin-top:6px}
